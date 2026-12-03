@@ -1,0 +1,17 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+*.log
+rag_engine_v1.py
+indexes/
+processed/
+dataset/
+.ollama/
+*.safetensors
+*.gguf
+*.onnx
